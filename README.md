@@ -60,7 +60,7 @@ The dashboard has three pages:
 2. **Where trials happen:** a map of trial sites, sites by country, top 10 countries, and a funnel of the top countries.
 3. **Phases and dropout:** Phase II vs Phase III dropout, dropout by therapeutic area, median duration by phase, and a phase slicer.
 
-The dashboard is exported as a PDF in docs/evidence/w4_dashboard.pdf. The Power BI file (.pbix) is kept locally because of GitHub's file size limit.
+The dashboard is exported as a PDF in docs/clinical_analysis.pdf. The Power BI file (.pbix) is kept locally because of GitHub's file size limit.
 
 ## Limitations
 
