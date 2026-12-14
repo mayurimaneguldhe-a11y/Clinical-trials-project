@@ -1,0 +1,5 @@
+data/raw/
+data/processed/
+data/exports/
+data/*.db
+.ipynb_checkpoints/
