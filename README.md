@@ -39,7 +39,7 @@ clinical-trials-project/
 ├── notebooks/                # Jupyter notebooks (cleaning, loading)
 ├── sql/                      # SQL queries q01 to q10 and schema
 ├── excel/                    # Statistical analysis workbook and inputs
-├── dashboard/                # Power BI file (.pbix)
+├── dashboard/                # Power BI file (.pbix), kept locally
 └── docs/                     # Reports, memo, ERD, evidence, presentation
 ```
 
@@ -50,7 +50,7 @@ clinical-trials-project/
 3. Open the loading notebook to create `data/trials.db`.
 4. Open `trials.db` in DB Browser for SQLite and run the queries in `sql/`.
 5. Open `excel/statistical_analysis.xlsx` to view the statistics.
-6. Open the Power BI file in `dashboard/`. If the data is not connected, load `data/processed/trials_clean.csv` and `data/processed/sites.csv`.
+6. 6. The dashboard is shown in docs/evidence/clinical_analysis.pdf. To rebuild it in Power BI Desktop, load data/processed/trials_clean.csv and data/processed/sites.csv.
 
 ## Dashboard
 
@@ -60,7 +60,7 @@ The dashboard has three pages:
 2. **Where trials happen:** a map of trial sites, sites by country, top 10 countries, and a funnel of the top countries.
 3. **Phases and dropout:** Phase II vs Phase III dropout, dropout by therapeutic area, median duration by phase, and a phase slicer.
 
-Screenshots are in `docs/evidence/` (PDF export: `w4_dashboard.pdf`).
+The dashboard is exported as a PDF in docs/evidence/w4_dashboard.pdf. The Power BI file (.pbix) is kept locally because of GitHub's file size limit.
 
 ## Limitations
 
